@@ -1,26 +1,73 @@
-Hi there, I'm Amol Dhawle! 👋
-I'm a passionate Web3 & Full-Stack Developer with a keen eye for building scalable and efficient web applications. Welcome to my GitHub profile!
+# Hi there, I'm Amol Dhawle! 👋
 
-About Me ℹ️
+🚀 Full-Stack Developer focused on building scalable backend systems and microservices architectures.  
+I enjoy designing real-world applications with clean architecture, high performance, and production-ready features.
 
-🔗 I specialize in Web3 development—building on Ethereum, and exploring the DeFi ecosystem.
-⚡ Experienced with Solidity, Smart Contracts, and dApp development, along with MERN stack for full-stack integration.
-🌱 Constantly learning—currently diving deeper into Rust and blockchain scalability solutions.
-🎓 Master’s in Computer Applications (MCA) from Mumbai University.
-🛠️ Projects include a Decentralized Stablecoin Protocol (DeFi) and a Smart Contract Lottery powered by Chainlink.
+---
 
-## Get in Touch 📫
+## 💡 About Me
 
-📫 Reach me at amoldhawle2@gmail.com. 
-Connect with me on LinkedIn. https://www.linkedin.com/in/amol-dhawle-13b645150/. 
-Feel free to explore my repositories and don't hesitate to reach out if you have any questions or collaboration opportunities!
+- 🏗️ Built a **production-grade e-commerce platform (Shopitt)** using microservices architecture  
+- ⚙️ Strong in **Node.js, Express, Prisma, and system design**
+- 💳 Experienced in **Stripe payment integration, Webhooks, and real-time systems**
+- ⚡ Worked with **Redis caching, WebSockets, Cron jobs, and API Gateway architecture**
+- 🔗 Also experienced in **Web3 development (Solidity, DeFi, Smart Contracts)**
+- 🎓 MCA Graduate from Mumbai University
 
-## Skills
-Web3 & Blockchain: Solidity, Foundry, Hardhat, Chainlink, Internet Computer Protocol (ICP), Smart Contracts, DeFi, DAOs, NFTs
-Languages: JavaScript, HTML/CSS, Solidity, Rust, C, C++
-Frontend: React.js, TaiwindCss, ChakraUI, MaterialUI
-Backend: Node.js, Express.js
-Databases: MongoDB, PostgreSQL, MySQL
-Tools & Technologies: Git, Docker, Kubernetes.
+---
 
+## 🔥 Featured Projects
 
+### 🛒 Shopitt – Scalable E-commerce Platform
+- Microservices architecture using **NX monorepo**
+- Services: Auth, Product, Order, Seller, User, API Gateway, Chat
+- 💳 Stripe integration with secure webhook handling
+- ⚡ Real-time notifications using WebSockets
+- 🚀 Redis caching for performance optimization
+- ⏱️ Cron jobs for automation (event expiry, product lifecycle)
+
+---
+
+### 💰 Decentralized Stablecoin Protocol (DeFi)
+- Built a fully collateralized stablecoin system
+- Implemented liquidation logic and price feeds using Chainlink
+- Focused on security, testing, and reliability
+
+---
+
+### ✈️ Airline Booking System
+- Microservices with Node.js and Express
+- RabbitMQ for event-driven communication
+- JWT authentication and email notifications
+
+---
+
+## 🧠 Tech Stack
+
+### Backend & System Design
+- Node.js, Express.js, Prisma, REST APIs
+- Microservices, API Gateway, Redis, WebSockets, Cron Jobs
+
+### Frontend
+- React.js, TailwindCSS, JavaScript, TypeScript
+
+### Databases
+- MongoDB, MySQL, PostgreSQL
+
+### Blockchain
+- Solidity, Foundry, Hardhat, Chainlink, Ethers.js
+
+### Tools
+- Git, Docker, Kubernetes (basic), Postman, Stripe
+
+---
+
+## 📫 Let's Connect
+
+- 📧 Email: amoldhawle2@gmail.com  
+- 💼 LinkedIn: https://www.linkedin.com/in/amol-dhawle-13b645150  
+- 🌐 Portfolio: https://amol-dhawle-portfolio-bice-five-51.vercel.app/
+
+---
+
+⭐ Feel free to explore my repositories and reach out for collaboration or opportunities!
