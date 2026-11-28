@@ -49,13 +49,10 @@ I enjoy designing real-world applications with clean architecture, high performa
 - Microservices, API Gateway, Redis, WebSockets, Cron Jobs
 
 ### Frontend
-- React.js, TailwindCSS, JavaScript, TypeScript
+- HTML5, CSS3, JavaScript, TypeScript, React.js, TailwindCSS , NextJs
 
 ### Databases
 - MongoDB, MySQL, PostgreSQL
-
-### Blockchain
-- Solidity, Foundry, Hardhat, Chainlink, Ethers.js
 
 ### Tools
 - Git, Docker, Kubernetes (basic), Postman, Stripe
